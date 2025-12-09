@@ -1,0 +1,112 @@
+Murder --------
+Attacker: dragon NPC_0 19 19
+Killed: bull NPC_1 12 0
+
+Murder --------
+Attacker: dragon NPC_0 0 0
+Killed: bull NPC_4 19 19
+
+Murder --------
+Attacker: dragon NPC_0 0 19
+Killed: bull NPC_9 0 19
+
+Murder --------
+Attacker: dragon NPC_0 0 6
+Killed: bull NPC_14 19 17
+
+Murder --------
+Attacker: dragon NPC_0 19 12
+Killed: bull NPC_21 19 0
+
+Murder --------
+Attacker: dragon NPC_0 19 0
+Killed: bull NPC_33 6 0
+
+Murder --------
+Attacker: dragon NPC_0 0 0
+Killed: bull NPC_36 0 0
+
+Murder --------
+Attacker: dragon NPC_0 0 19
+Killed: bull NPC_37 3 0
+
+Murder --------
+Attacker: dragon NPC_0 19 19
+Killed: bull NPC_38 0 13
+
+Murder --------
+Attacker: dragon NPC_0 0 19
+Killed: bull NPC_43 0 6
+
+Murder --------
+Attacker: dragon NPC_0 19 0
+Killed: bull NPC_44 19 0
+
+Murder --------
+Attacker: dragon NPC_0 0 19
+Killed: bull NPC_46 6 0
+
+Murder --------
+Attacker: dragon NPC_0 0 7
+Killed: bull NPC_48 2 0
+
+Murder --------
+Attacker: dragon NPC_0 0 19
+Killed: bull NPC_49 0 19
+
+Murder --------
+Attacker: dragon NPC_2 0 19
+Killed: bull NPC_4 19 19
+
+Murder --------
+Attacker: dragon NPC_2 19 0
+Killed: bull NPC_21 19 19
+
+Murder --------
+Attacker: dragon NPC_2 0 19
+Killed: bull NPC_36 19 19
+
+Murder --------
+Attacker: dragon NPC_2 18 0
+Killed: bull NPC_38 19 0
+
+Murder --------
+Attacker: dragon NPC_2 0 0
+Killed: bull NPC_43 0 18
+
+Murder --------
+Attacker: dragon NPC_2 0 0
+Killed: bull NPC_46 19 19
+
+Murder --------
+Attacker: dragon NPC_2 0 19
+Killed: bull NPC_48 0 19
+
+Murder --------
+Attacker: bull NPC_4 6 19
+Killed: toad NPC_8 13 5
+
+Murder --------
+Attacker: bull NPC_4 6 0
+Killed: toad NPC_13 11 6
+
+Murder --------
+Attacker: bull NPC_4 5 0
+Killed: toad NPC_31 15 3
+
+Murder --------
+Attacker: bull NPC_4 11 0
+Killed: toad NPC_45 17 6
+
+Murder --------
+Attacker: dragon NPC_6 0 19
+Killed: bull NPC_4 19 19
+
+Murder --------
+Attacker: dragon NPC_6 0 19
+Killed: bull NPC_21 0 19
+
+Murder --------
+Attacker: dragon NPC_6 9 0
+Killed: bull NPC_43 0 0
+
